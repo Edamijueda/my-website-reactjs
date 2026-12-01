@@ -86,6 +86,12 @@ const StyledTabButton = styled.button`
   }
   @media (max-width: 600px) {
     ${({ theme }) => theme.mixins.flexCenter};
+    /*
+     * The 100% width above plus a 120px floor clipped any label longer than about
+     * eleven characters — the strip scrolls sideways, so there is room to grow into.
+     */
+    width: auto;
+    flex-shrink: 0;
     min-width: 120px;
     padding: 0 15px;
     border-left: 0;
@@ -143,6 +149,15 @@ const StyledTabPanel = styled.div`
 
   ul {
     ${({ theme }) => theme.mixins.fancyList};
+
+    /*
+     * Links written in a job's markdown inherited the slate of the body text with
+     * no underline, so they read as plain prose — the only way to find one was to
+     * sweep the mouse across the paragraph.
+     */
+    a {
+      ${({ theme }) => theme.mixins.inlineLink};
+    }
   }
 
   h3 {
