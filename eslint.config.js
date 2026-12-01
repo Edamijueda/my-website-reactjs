@@ -39,9 +39,12 @@ module.exports = [
        * Stated rather than detected. `version: 'detect'` makes eslint-plugin-react
        * call `context.getFilename()`, which ESLint removed in v10 — it throws before
        * linting a single file. Keep this in step with the React version in
-       * package.json.
+       * package.json: eslint-plugin-react gates version-sensitive rules on this
+       * number, so a stale one switches checks off without saying so. While it read
+       * `17.0`, react/no-deprecated stayed quiet about `ReactDOM.render` — deprecated
+       * since 18 — through the 18 and 19 upgrades.
        */
-      react: { version: '17.0' },
+      react: { version: '19.3' },
     },
     rules: {
       'no-console': ['error', { allow: ['warn', 'error'] }],
