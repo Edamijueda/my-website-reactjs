@@ -13,4 +13,4 @@ url: 'https://www.digitalsanctuary.com/'
 - Replaced deprecated `@Temporal` and `java.util.Date` usage with `java.time.Instant` across both repositories. [#283](https://github.com/devondragon/SpringUserFramework/pull/283), [#65](https://github.com/devondragon/SpringUserFrameworkDemoApp/pull/65)
 - Made controller path mappings configurable, so applications can remap the framework's built-in endpoints. [#139](https://github.com/devondragon/SpringUserFramework/pull/139)
 - Added an Adminer service to the demo app's Docker environment for local database inspection. [#6](https://github.com/devondragon/SpringUserFrameworkDemoApp/pull/6)
-- <a href="/letter-of-recommendation-digital-santuary.pdf" target="_blank" rel="noopener noreferrer">Letter of recommendation</a> from Devon Hillard, the framework's author and maintainer.
+- <a href="/letter-of-recommendation-digital-sanctuary.pdf" target="_blank" rel="noopener noreferrer">Letter of recommendation</a> from Devon Hillard, the framework's author and maintainer.
