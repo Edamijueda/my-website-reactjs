@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, createRef } from 'react';
-import { useStaticQuery, graphql } from 'gatsby';
+import { Link, useStaticQuery, graphql } from 'gatsby';
 import { CSSTransition, TransitionGroup } from 'react-transition-group';
 import styled from 'styled-components';
 import { srConfig } from '@config';
@@ -271,6 +271,15 @@ const Projects = () => {
   return (
     <StyledProjectsSection>
       <h2 ref={revealTitle}>Other Noteworthy Projects</h2>
+
+      {/*
+       * The only link to /archive/ anywhere on the site. Its styles (.archive-link
+       * above) and its scrollreveal ref were both still here after the link itself
+       * was removed, so sr.reveal() was being handed a null.
+       */}
+      <Link className="inline-link archive-link" to="/archive/" ref={revealArchiveLink}>
+        view the archive
+      </Link>
 
       <ul className="projects-grid">
         {prefersReducedMotion ? (
