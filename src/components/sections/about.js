@@ -19,6 +19,14 @@ const StyledAboutSection = styled.section`
   }
 `;
 const StyledText = styled.div`
+  /*
+   * Without this these render in the body slate with no underline, inherited from the
+   * global anchor rule, so they read as plain prose. Same fix as the job panels.
+   */
+  p a {
+    ${({ theme }) => theme.mixins.inlineLink};
+  }
+
   ul.skills-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(140px, 200px));
@@ -159,10 +167,20 @@ const About = () => {
             <p>
               I’ve had the privilege of Delivering custom softwares during my time with{' '}
               {/* <a href="https://www.upwork.com/">Upwork</a>. Delivered custom softwares during my time with{' '} */}
-              <a href="https://www.digitalsanctuary.com">Digital Santuary</a>,{' '}
+              {/* <a href="https://www.digitalsanctuary.com">Digital Santuary</a>,{' '} */}
               <a href="https://wazobia.tech/">Zinox technology</a> and{' '}
-              <a href="https://www.collaction.org/">Collaction</a>. Now working with the team at
-              DataFidelity, building POSTCODE-NG.
+              <a href="https://www.collaction.org/">Collaction</a>. Now working with the team at{' '}
+              <a href="https://datafidelity.ng/" target="_blank" rel="noopener noreferrer">
+                Data Fidelity
+              </a>
+              , building{' '}
+              <a
+                href="https://platform-ui-staging.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Api Marketplace
+              </a>
+              .
             </p>
             <p>Here are a few technologies I’ve mastered:</p>
           </div>

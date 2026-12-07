@@ -40,6 +40,15 @@ const StyledHeroSection = styled.section`
     max-width: 540px;
   }
 
+  /*
+   * The global stylesheet gives every anchor the inherited colour and no underline, so a
+   * link in this paragraph was the same slate as the prose around it and could only be
+   * found by sweeping the mouse over it. Same fix as the job panels.
+   */
+  p a {
+    ${({ theme }) => theme.mixins.inlineLink};
+  }
+
   .email-link {
     ${({ theme }) => theme.mixins.bigButton};
     margin-top: 50px;
@@ -65,26 +74,29 @@ const Hero = () => {
   const four = (
     <>
       <p>
-        Software engineer 👨🏽‍💻 building exceptional digital experiences. Automate processes +
-        Integrate AI into Apps. Currently focused on Postcode-NG
-        {/* <a
-          href="https://play.google.com/store/apps/details?id=org.collaction.collaction_app&pli=1"
+        Software engineer 👨🏽‍💻 building exceptional digital experiences. Business process automation
+        with verifiable agentic AI. Currently focused on an{' '}
+        <a
+          href="https://platform-ui-staging.onrender.com/"
           target="_blank"
-          rel="noreferrer">
-          Postcode-NG
-        </a> */}
-        , a solution for easy postcodes lookup by states, city or street. In my spare time 👉🏽{' '}
-        Contribute to <a href="https://github.com/devondragon/SpringUserFramework">OpenSource</a>.{' '}
-        {/* <em>Practising to get better at building AI features into Apps</em>. */}
+          rel="noopener noreferrer">
+          API Marketplace
+        </a>
+        , where companies list their APIs and subscribers pay for what they call. In my spare time{' '}
+        👉🏽 Contribute to{' '}
+        <a
+          href="/letter-of-recommendation-digital-sanctuary.pdf"
+          target="_blank"
+          rel="noopener noreferrer">
+          OpenSource
+        </a>
+        .
       </p>
     </>
   );
+
   const five = (
-    <a
-      className="email-link"
-      href="https://wa.me/qr/64TXVGPQ5RFXL1 "
-      target="_blank"
-      rel="noreferrer">
+    <a className="email-link" href="https://wa.me/2348189808987" target="_blank" rel="noreferrer">
       Request Demo!
     </a>
   );
