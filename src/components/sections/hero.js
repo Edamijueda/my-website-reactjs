@@ -75,12 +75,12 @@ const Hero = () => {
     <>
       <p>
         Software engineer 👨🏽‍💻 building exceptional digital experiences. Business process automation
-        with verifiable agentic AI. Currently focused on{' '}
+        with verifiable agentic AI. Currently focused on an{' '}
         <a
           href="https://platform-ui-staging.onrender.com/"
           target="_blank"
           rel="noopener noreferrer">
-          an API Marketplace
+          API Marketplace
         </a>
         , where companies list their APIs and subscribers pay for what they call. In my spare time{' '}
         👉🏽 Contribute to{' '}
