@@ -19,6 +19,14 @@ const StyledAboutSection = styled.section`
   }
 `;
 const StyledText = styled.div`
+  /*
+   * Without this these render in the body slate with no underline, inherited from the
+   * global anchor rule, so they read as plain prose. Same fix as the job panels.
+   */
+  p a {
+    ${({ theme }) => theme.mixins.inlineLink};
+  }
+
   ul.skills-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(140px, 200px));
