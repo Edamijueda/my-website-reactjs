@@ -76,7 +76,10 @@ const Hero = () => {
       <p>
         Software engineer 👨🏽‍💻 building exceptional digital experiences. Business process automation
         with verifiable agentic AI. Currently focused on{' '}
-        <a href="/data-fidelity-contributions.pdf" target="_blank" rel="noopener noreferrer">
+        <a
+          href="https://platform-ui-staging.onrender.com/"
+          target="_blank"
+          rel="noopener noreferrer">
           an API Marketplace
         </a>
         , where companies list their APIs and subscribers pay for what they call. In my spare time{' '}

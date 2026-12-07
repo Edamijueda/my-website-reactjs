@@ -159,10 +159,20 @@ const About = () => {
             <p>
               I’ve had the privilege of Delivering custom softwares during my time with{' '}
               {/* <a href="https://www.upwork.com/">Upwork</a>. Delivered custom softwares during my time with{' '} */}
-              <a href="https://www.digitalsanctuary.com">Digital Santuary</a>,{' '}
+              {/* <a href="https://www.digitalsanctuary.com">Digital Santuary</a>,{' '} */}
               <a href="https://wazobia.tech/">Zinox technology</a> and{' '}
-              <a href="https://www.collaction.org/">Collaction</a>. Now working with the team at
-              DataFidelity, building POSTCODE-NG.
+              <a href="https://www.collaction.org/">Collaction</a>. Now working with the team at{' '}
+              <a href="https://datafidelity.ng/" target="_blank" rel="noopener noreferrer">
+                Data Fidelity
+              </a>
+              , building{' '}
+              <a
+                href="https://platform-ui-staging.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Api Marketplace
+              </a>
+              .
             </p>
             <p>Here are a few technologies I’ve mastered:</p>
           </div>
