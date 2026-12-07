@@ -9,7 +9,7 @@ range: 'Aug 2023 - Present'
 url: 'https://datafidelity.ng/'
 ---
 
-- Building its API marketplace. A platform where one company lists an API for sale and other companies subscribe to it, call it and are billed for what they use. From the seller onboarding flow to the gateway to provider payouts.
+- Building its <a href="https://platform-ui-staging.onrender.com/" target="_blank" rel="noopener noreferrer">API marketplace</a>. A platform where one company lists an API for sale and other companies subscribe to it, call it and are billed for what they use. From the seller onboarding flow to the gateway to provider payouts.
 - <u>Why this work matters</u>: a company that sells access to its data has to trust that every request is counted correctly, because that count is the invoice. Both sides are watching it. The buyer will not accept being overcharged, and the seller will not accept being underpaid. Getting that number right is the business.
 - I'm one of the lead engineers building and delivering the project features: key authentication, a rate limiter written as a Redis Lua script, provider credential injection, and a usage outbox that never drops a billable call.
 - Built the listing flow so a provider imports an OpenAPI or Swagger specification and the endpoints are read from it, with versioning, and four subscription plans with usage bands.
