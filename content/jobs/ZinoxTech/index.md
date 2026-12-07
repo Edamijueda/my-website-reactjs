@@ -1,9 +1,9 @@
 ---
-date: '2021-06-03'
+date: '2023-03-01'
 title: 'Software Engineer'
 company: 'Zinox'
 location: 'Lekki, NG'
-range: 'Feb 2021 - Mar 2022'
+range: 'Feb 2022 - Mar 2023'
 url: 'https://wazobia.tech/'
 ---
 

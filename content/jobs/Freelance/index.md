@@ -1,9 +1,9 @@
 ---
-date: '2019-03-01'
+date: '2021-12-01'
 title: 'Software Engineer'
 company: 'Fiverr'
 location: 'Remotely'
-range: 'Jan 2018 - Dec 2020'
+range: 'Jan 2019 - Dec 2021'
 url: 'https://www.fiverr.com/'
 ---
 
