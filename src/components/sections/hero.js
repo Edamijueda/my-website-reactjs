@@ -96,11 +96,7 @@ const Hero = () => {
   );
 
   const five = (
-    <a
-      className="email-link"
-      href="https://wa.me/qr/64TXVGPQ5RFXL1 "
-      target="_blank"
-      rel="noreferrer">
+    <a className="email-link" href="https://wa.me/2348189808987" target="_blank" rel="noreferrer">
       Request Demo!
     </a>
   );
