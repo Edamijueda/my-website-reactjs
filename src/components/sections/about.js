@@ -19,6 +19,14 @@ const StyledAboutSection = styled.section`
   }
 `;
 const StyledText = styled.div`
+  /*
+   * The global stylesheet gives every anchor the inherited colour and no underline, so
+   * these read as plain prose. Same fix as the hero and the job panels.
+   */
+  p a {
+    ${({ theme }) => theme.mixins.inlineLink};
+  }
+
   ul.skills-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(140px, 200px));
@@ -149,22 +157,35 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              I enjoy creating things that live on the internet. Implemented Configurable{' '}
-              <a href="https://github.com/devondragon/SpringUserFramework/issues/158">
-                Password Policy
-              </a>{' '}
-              to validate user's password!
+              I enjoy creating things that live on the internet. Business process automation, and
+              agentic AI built so a human can check what it did.
             </p>
 
             <p>
-              I’ve had the privilege of Delivering custom softwares during my time with{' '}
-              {/* <a href="https://www.upwork.com/">Upwork</a>. Delivered custom softwares during my time with{' '} */}
-              <a href="https://www.digitalsanctuary.com">Digital Santuary</a>,{' '}
-              <a href="https://wazobia.tech/">Zinox technology</a> and{' '}
-              <a href="https://www.collaction.org/">Collaction</a>. Now working with the team at
-              DataFidelity, building POSTCODE-NG.
+              Now with the team at{' '}
+              <a href="https://datafidelity.ng/" target="_blank" rel="noopener noreferrer">
+                Data Fidelity
+              </a>
+              , building an API Marketplace where companies list their APIs and subscribers pay for
+              the calls they make. Before that, custom software for{' '}
+              <a href="https://wazobia.tech/" target="_blank" rel="noopener noreferrer">
+                Zinox Technology
+              </a>{' '}
+              and{' '}
+              <a href="https://www.collaction.org/" target="_blank" rel="noopener noreferrer">
+                Collaction
+              </a>
+              . In the open, I contribute to{' '}
+              <a
+                href="https://github.com/devondragon/SpringUserFramework"
+                target="_blank"
+                rel="noopener noreferrer">
+                Spring User Framework
+              </a>
+              , where I built the foundation of its passkey support.
             </p>
-            <p>Here are a few technologies I’ve mastered:</p>
+
+            <p>Here are a few technologies I work with:</p>
           </div>
 
           <ul className="skills-list">
