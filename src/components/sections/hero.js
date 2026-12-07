@@ -82,19 +82,12 @@ const Hero = () => {
         , where companies list their APIs and subscribers pay for what they call. In my spare time{' '}
         👉🏽 Contribute to{' '}
         <a
-          href="https://github.com/devondragon/SpringUserFramework"
+          href="/letter-of-recommendation-digital-sanctuary.pdf"
           target="_blank"
           rel="noopener noreferrer">
           OpenSource
         </a>
-        ,{' '}
-        <a
-          href="/letter-of-recommendation-digital-sanctuary.pdf"
-          target="_blank"
-          rel="noopener noreferrer">
-          recommended
-        </a>{' '}
-        by the maintainer.
+        .
       </p>
     </>
   );
